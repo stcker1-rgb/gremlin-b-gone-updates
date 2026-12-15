@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.10",
+  "versionCode": 16,
+  "versionName": "3.3",
   "apkUrl": "https://raw.githubusercontent.com/stcker1-rgb/gremlin-b-gone-updates/main/Gremlin-B-Gone.apk",
-  "whatsNew": "Opens on your homepage now. Change my keyboard with a Choose button. Keyboard switch lives in Settings. Keys are crisp."
+  "whatsNew": "Your gremlin header is on the home page, and his face is your app button now."
 }
